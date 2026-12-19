@@ -189,7 +189,7 @@ e.preventDefault();
 const name=oName.value.trim(),phone=oPhone.value.trim(),msg=oMsg.value.trim();
 const btn=e.target.querySelector('button');const old=btn.textContent;btn.textContent='Sending...';btn.disabled=true;
 try{
-const r=await fetch('https://formsubmit.co/ajax/zubayerahmedjanu@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+const r=await fetch('https://formsubmit.co/ajax/d83bff9ac0f2721844bb377c2def0e75',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
 body:JSON.stringify({name:name,phone:phone,package:'Premium Package · ৳25,000 per month',message:msg,_subject:'New Pemar Lab order: Premium Package',_template:'table'})});
 if(!r.ok)throw 0;
 orderMsg.textContent='Thank you, '+name+'. Your Premium Package order is received. We will contact you soon.';
